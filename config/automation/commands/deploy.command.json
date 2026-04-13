@@ -1,7 +1,0 @@
-{
-  "id": "deploy",
-  "description": "Run approved deploy workflow",
-  "owner": "ops-orchestrator",
-  "entrypoint": "scripts/deploy-approved.sh",
-  "requiresApproval": true
-}

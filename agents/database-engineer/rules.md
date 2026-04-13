@@ -1,3 +1,0 @@
-- Toda tabla tenant-scoped debe incluir organization_id
-- RLS es obligatoria para lectura y escritura cuando aplique
-- No aprobar queries que mezclen tenants

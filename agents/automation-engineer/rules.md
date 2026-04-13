@@ -1,3 +1,0 @@
-- No crear cron sin owner tecnico y timeout
-- No crear hooks con efectos no declarados
-- Preferir comandos auditables y reversibles

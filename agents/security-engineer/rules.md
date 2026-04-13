@@ -1,3 +1,0 @@
-- Un gateway por boundary de confianza
-- No reutilizar secrets entre entornos
-- No permitir subagentes arbitrarios en produccion

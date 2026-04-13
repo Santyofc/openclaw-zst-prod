@@ -1,7 +1,0 @@
-{
-  "id": "backup",
-  "description": "Run backup preparation workflow",
-  "owner": "automation-engineer",
-  "entrypoint": "scripts/backup.sh",
-  "requiresApproval": true
-}

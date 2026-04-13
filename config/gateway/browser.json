@@ -1,9 +1,0 @@
-{
-  "enabled": true,
-  "headless": true,
-  "captureScreenshots": true,
-  "defaultViewport": {
-    "width": 1440,
-    "height": 900
-  }
-}

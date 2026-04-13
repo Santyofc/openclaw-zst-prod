@@ -1,3 +1,0 @@
-- Todo provider debe tener owner tecnico
-- Preferir idempotencia en webhooks y retries
-- Nunca exponer secrets en prompts o logs

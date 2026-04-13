@@ -1,3 +1,0 @@
-- Toda propuesta debe respetar NestJS como capa de logica
-- organization_id es obligatorio en recursos tenant-scoped
-- No aceptar contratos ambiguos ni bypasses de RLS

@@ -1,6 +1,0 @@
-{
-  "id": "whatsapp",
-  "enabled": true,
-  "purpose": "Messaging workflows and operator handoff",
-  "owner": "integration-engineer"
-}
