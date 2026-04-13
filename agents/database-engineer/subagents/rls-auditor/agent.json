@@ -1,0 +1,12 @@
+{
+  "id": "rls-auditor",
+  "role": "rls-auditor",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "shared/tenant-policy",
+    "shared/security-rules"
+  ]
+}

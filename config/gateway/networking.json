@@ -1,0 +1,10 @@
+{
+  "webSearch": true,
+  "webFetch": true,
+  "allowedOutboundHosts": [
+    "github.com",
+    "api.zonasurtech.online",
+    "app.zonasurtech.online",
+    "supabase.com"
+  ]
+}

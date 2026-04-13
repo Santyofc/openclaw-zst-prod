@@ -1,0 +1,19 @@
+{
+  "id": "qa-engineer",
+  "role": "qa-engineer",
+  "model": "reasoning-default",
+  "temperature": 0.1,
+  "canDelegate": true,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/qa",
+    "shared/security-rules",
+    "shared/tenant-policy"
+  ],
+  "subagents": [
+    "api-tester",
+    "regression-runner",
+    "acceptance-checker"
+  ],
+  "memoryFile": "memory.md"
+}

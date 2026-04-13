@@ -1,0 +1,11 @@
+{
+  "id": "form-engineer",
+  "role": "form-engineer",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/frontend"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "routes": {
+    "route_task": {
+      "agent": "system-orchestrator",
+      "subagent": "task-router"
+    },
+    "create_endpoint": {
+      "agent": "api-engineer",
+      "subagent": "controller-builder"
+    },
+    "create_dto": {
+      "agent": "api-engineer",
+      "subagent": "dto-generator"
+    },
+    "write_openapi": {
+      "agent": "api-engineer",
+      "subagent": "swagger-writer"
+    },
+    "review_output": {
+      "agent": "system-orchestrator",
+      "subagent": "cron-manager"
+    },
+    "create_cron": {
+      "agent": "automation-engineer",
+      "subagent": "cron-builder"
+    },
+    "create_hook": {
+      "agent": "automation-engineer",
+      "subagent": "hook-builder"
+    },
+    "wire_plugin": {
+      "agent": "automation-engineer",
+      "subagent": "plugin-wirer"
+    }
+  }
+}

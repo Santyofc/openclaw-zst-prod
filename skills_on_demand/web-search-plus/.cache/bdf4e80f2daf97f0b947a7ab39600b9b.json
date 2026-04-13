@@ -1,0 +1,86 @@
+{
+  "provider": "serper",
+  "query": "companies like Stripe",
+  "results": [
+    {
+      "title": "I made a list of all Stripe™️ alternatives (StripeAlternatives.com)",
+      "url": "https://www.reddit.com/r/SideProject/comments/18mrs2d/i_made_a_list_of_all_stripe_alternatives/",
+      "snippet": "Chargebee is an alternative for Stripe subscription management, but Chargebee isn't a payment processor. It allows you to management ...",
+      "score": 1.0,
+      "date": "Dec 20, 2023"
+    },
+    {
+      "title": "Stripe Alternatives | Top 7 Providers in 2026 - Paddle",
+      "url": "https://www.paddle.com/alternatives/stripe",
+      "snippet": "We've analyzed seven alternatives to Stripe, ranging from PSPs and payment gateways to more modern payment solutions like a merchant of record.",
+      "score": 0.9,
+      "date": null
+    },
+    {
+      "title": "The 5 Best Stripe Alternatives in 2026 - GoCardless",
+      "url": "https://gocardless.com/guides/posts/top-5-stripe-alternatives/",
+      "snippet": "Top 5 Stripe Alternatives · 1. GoCardless · 2. Square · 3. Authorize.net · 4. 2Checkout · 5. Adyen.",
+      "score": 0.8,
+      "date": null
+    },
+    {
+      "title": "Best Stripe Connect Alternatives for Business Payouts - Tipalti",
+      "url": "https://tipalti.com/resources/learn/stripe-competitors-and-alternatives/",
+      "snippet": "What is Stripe Connect? · The Top Stripe Connect Competitors · 1. Tipalti · 2. Hyperwallet · 3. PayPal Payouts · 4. Payoneer · 5. Wise · 6. Trolley ...",
+      "score": 0.7,
+      "date": "Mar 4, 2026"
+    },
+    {
+      "title": "The Best Stripe Alternatives To Use In 2026 - YouTube",
+      "url": "https://www.youtube.com/watch?v=UUsOWyqUCjw",
+      "snippet": "Looking for the best Stripe alternatives in 2025? Whether you're frustrated with high fees, sudden account holds, or Stripe's complex ...",
+      "score": 0.6,
+      "date": "Feb 27, 2025"
+    }
+  ],
+  "images": [],
+  "answer": "Chargebee is an alternative for Stripe subscription management, but Chargebee isn't a payment processor. It allows you to management ...",
+  "knowledge_graph": null,
+  "related_searches": [
+    "Companies like stripe reddit",
+    "Alternatives to Stripe and PayPal",
+    "Stripe alternatives for international payments",
+    "Stripe alternatives for SaaS",
+    "Stripe competitors in usa",
+    "Adyen",
+    "Cheaper alternatives to Stripe",
+    "Stripe vs other payment processors"
+  ],
+  "routing": {
+    "auto_routed": true,
+    "provider": "serper",
+    "confidence": 0.0,
+    "confidence_level": "low",
+    "reason": "no_signals_matched",
+    "top_signals": [],
+    "scores": {
+      "serper": 0.0
+    }
+  },
+  "_cache_timestamp": 1775642847.9492366,
+  "_cache_key": "bdf4e80f2daf97f0b947a7ab39600b9b",
+  "_cache_query": "companies like Stripe",
+  "_cache_provider": "serper",
+  "_cache_max_results": 5,
+  "_cache_params": {
+    "locale": "us:en",
+    "freshness": null,
+    "time_range": null,
+    "include_domains": null,
+    "exclude_domains": null,
+    "topic": "general",
+    "search_engines": null,
+    "include_news": true,
+    "search_type": "search",
+    "exa_type": "neural",
+    "exa_depth": "normal",
+    "exa_verbosity": "standard",
+    "category": null,
+    "similar_url": null
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "provider": "serper",
+  "query": "how does quantum computing work",
+  "results": [
+    {
+      "title": "What Is Quantum Computing? | IBM",
+      "url": "https://www.ibm.com/think/topics/quantum-computing",
+      "snippet": "A computation on a quantum computer works by preparing a superposition of computational states. A quantum circuit, prepared by the user, uses ...",
+      "score": 1.0,
+      "date": "Jun 10, 2025"
+    },
+    {
+      "title": "Explain it like I'm 5? : r/QuantumComputing - Reddit",
+      "url": "https://www.reddit.com/r/QuantumComputing/comments/yjnvwh/explain_it_like_im_5/",
+      "snippet": "Quantum Computers work by using the laws of Quantum Physics which enable it to perform selected applications at a faster rate.",
+      "score": 0.9,
+      "date": "Nov 1, 2022"
+    },
+    {
+      "title": "Quantum Computing Explained | NIST",
+      "url": "https://www.nist.gov/quantum-information-science/quantum-computing-explained",
+      "snippet": "These computers work by harnessing quantum physics — the strange, often counterintuitive laws that govern the universe at its smallest scales ...",
+      "score": 0.8,
+      "date": "Mar 18, 2025"
+    },
+    {
+      "title": "Quantum computing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+      "snippet": "A quantum computer is a real or theoretical computer that exploits quantum phenomena like superposition and entanglement in an essential way.",
+      "score": 0.7,
+      "date": null
+    },
+    {
+      "title": "Quantum Computers Explained: How Quantum Computing Works",
+      "url": "https://www.youtube.com/watch?v=B3U1NDUiwSA",
+      "snippet": "Quantum Computing is the ability to predict the outcome of all possible paths simultaneously and choosing the best path to achieve the desired goal.",
+      "score": 0.6,
+      "date": "Sep 23, 2024"
+    }
+  ],
+  "images": [],
+  "answer": "A computation on a quantum computer works by preparing a superposition of computational states. A quantum circuit, prepared by the user, uses ...",
+  "knowledge_graph": null,
+  "related_searches": [
+    "How does quantum computing work for beginners",
+    "What is quantum computing with example",
+    "What is quantum computing used for",
+    "How does quantum computing work physics",
+    "How does quantum computing work reddit",
+    "Who invented quantum computing",
+    "Advantages of quantum computing",
+    "Why is quantum computing important"
+  ],
+  "routing": {
+    "auto_routed": true,
+    "provider": "serper",
+    "confidence": 0.0,
+    "confidence_level": "low",
+    "reason": "no_signals_matched",
+    "top_signals": [],
+    "scores": {
+      "serper": 0.0
+    }
+  },
+  "_cache_timestamp": 1775642847.1926153,
+  "_cache_key": "ed36d564b31f58e209d3028d47ae4ed5",
+  "_cache_query": "how does quantum computing work",
+  "_cache_provider": "serper",
+  "_cache_max_results": 5,
+  "_cache_params": {
+    "locale": "us:en",
+    "freshness": null,
+    "time_range": null,
+    "include_domains": null,
+    "exclude_domains": null,
+    "topic": "general",
+    "search_engines": null,
+    "include_news": true,
+    "search_type": "search",
+    "exa_type": "neural",
+    "exa_depth": "normal",
+    "exa_verbosity": "standard",
+    "category": null,
+    "similar_url": null
+  }
+}

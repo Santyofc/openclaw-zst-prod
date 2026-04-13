@@ -1,0 +1,11 @@
+{
+  "id": "api-tester",
+  "role": "api-tester",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/qa"
+  ]
+}

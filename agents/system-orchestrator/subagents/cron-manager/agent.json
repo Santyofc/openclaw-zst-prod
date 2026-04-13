@@ -1,0 +1,11 @@
+{
+  "id": "cron-manager",
+  "role": "cron-manager",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "readonly",
+  "skills": [
+    "automation/core"
+  ]
+}

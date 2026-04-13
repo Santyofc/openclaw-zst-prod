@@ -1,0 +1,11 @@
+{
+  "id": "dto-generator",
+  "role": "dto-generator",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/api"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "leads-followup",
+  "schedule": "0 9 * * 1-5",
+  "owner": "automation-engineer",
+  "agent": "automation-engineer",
+  "prompt": "Revisar leads pendientes, detectar falta de seguimiento y preparar acciones recomendadas sin ejecutar cambios destructivos.",
+  "timeoutSeconds": 180,
+  "enabled": true,
+  "notifyPolicy": "channel"
+}

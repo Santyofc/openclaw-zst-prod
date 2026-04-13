@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zonasurtech.local/schemas/cron.schema.json",
+  "title": "Cron Config",
+  "type": "object",
+  "required": ["id", "schedule", "owner", "agent", "prompt", "timeoutSeconds", "enabled", "notifyPolicy"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "schedule": { "type": "string", "minLength": 1 },
+    "owner": { "type": "string", "minLength": 1 },
+    "agent": { "type": "string", "minLength": 1 },
+    "prompt": { "type": "string", "minLength": 1 },
+    "timeoutSeconds": { "type": "integer", "minimum": 1 },
+    "enabled": { "type": "boolean" },
+    "notifyPolicy": {
+      "type": "string",
+      "enum": ["silent", "channel"]
+    }
+  },
+  "additionalProperties": true
+}

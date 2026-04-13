@@ -1,0 +1,12 @@
+{
+  "allowAgents": [
+    "task-router",
+    "cron-manager",
+    "dto-generator",
+    "controller-builder",
+    "swagger-writer",
+    "cron-builder",
+    "hook-builder",
+    "plugin-wirer"
+  ]
+}

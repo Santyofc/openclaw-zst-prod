@@ -1,0 +1,11 @@
+{
+  "id": "task-router",
+  "role": "task-router",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "readonly",
+  "skills": [
+    "shared/business-os"
+  ]
+}

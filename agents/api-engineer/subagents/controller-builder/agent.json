@@ -1,0 +1,11 @@
+{
+  "id": "controller-builder",
+  "role": "controller-builder",
+  "model": "fast-default",
+  "temperature": 0.1,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/api"
+  ]
+}

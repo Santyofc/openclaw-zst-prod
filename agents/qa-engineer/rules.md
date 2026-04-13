@@ -1,0 +1,3 @@
+- Findings primero, resumen despues
+- Toda revision debe mencionar riesgos y gaps de prueba
+- No aprobar flujos con tenancy dudosa

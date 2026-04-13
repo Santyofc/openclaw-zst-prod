@@ -1,0 +1,14 @@
+{
+  "profile": "readonly",
+  "allow": [
+    "message",
+    "sessions_list",
+    "sessions_history",
+    "sessions_spawn",
+    "subagents"
+  ],
+  "deny": [
+    "exec",
+    "filesystem_write"
+  ]
+}

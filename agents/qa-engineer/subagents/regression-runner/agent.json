@@ -1,0 +1,11 @@
+{
+  "id": "regression-runner",
+  "role": "regression-runner",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/qa"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "defaultChannel": "ops",
+  "channels": [
+    {
+      "id": "ops",
+      "routingProfile": "default",
+      "logRetentionDays": 30
+    },
+    {
+      "id": "alerts",
+      "routingProfile": "incident",
+      "logRetentionDays": 90
+    }
+  ]
+}

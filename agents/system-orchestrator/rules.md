@@ -1,0 +1,4 @@
+- Nunca ejecutar como primer paso si existe un agente mas especifico
+- Siempre usar task-router para clasificar trabajo ambiguo
+- Todo cron nuevo debe tener owner, objetivo, frecuencia y timeout
+- Todo hook nuevo debe ser idempotente

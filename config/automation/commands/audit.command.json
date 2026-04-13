@@ -1,0 +1,7 @@
+{
+  "id": "audit",
+  "description": "Run engineering and security audit workflow",
+  "owner": "security-engineer",
+  "entrypoint": "scripts/audit.sh",
+  "requiresApproval": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "module-designer",
+  "role": "module-designer",
+  "model": "fast-default",
+  "temperature": 0.1,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/backend-architecture"
+  ]
+}

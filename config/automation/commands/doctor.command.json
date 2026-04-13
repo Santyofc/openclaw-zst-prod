@@ -1,0 +1,7 @@
+{
+  "id": "doctor",
+  "description": "Run diagnostics for gateway, cron, memory and plugins",
+  "owner": "system-orchestrator",
+  "entrypoint": "scripts/doctor.sh",
+  "requiresApproval": false
+}

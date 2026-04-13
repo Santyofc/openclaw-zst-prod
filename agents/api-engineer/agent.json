@@ -1,0 +1,19 @@
+{
+  "id": "api-engineer",
+  "role": "api-engineer",
+  "model": "coding-default",
+  "temperature": 0.1,
+  "canDelegate": true,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/api",
+    "shared/security-rules",
+    "shared/tenant-policy"
+  ],
+  "subagents": [
+    "dto-generator",
+    "controller-builder",
+    "swagger-writer"
+  ],
+  "memoryFile": "memory.md"
+}

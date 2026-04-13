@@ -1,0 +1,44 @@
+{
+  "models": {
+    "default": "openai/gpt-4.1-mini",
+    "aliases": {
+      "fast-default": "openai/gpt-4.1-mini",
+      "reasoning-default": "anthropic/claude-sonnet-4-6",
+      "coding-default": "openai/gpt-4.1"
+    }
+  },
+  "agents": {
+    "defaults": {
+      "skills": [
+        "shared/business-os",
+        "shared/security-rules",
+        "shared/tenant-policy"
+      ]
+    },
+    "phase": "phase-1",
+    "list": [
+      { "id": "system-orchestrator", "skills": ["shared/business-os"] },
+      { "id": "api-engineer", "skills": ["engineering/api"] },
+      { "id": "automation-engineer", "skills": ["automation/core"] }
+    ]
+  },
+  "automation": {
+    "cron": true,
+    "hooks": true
+  },
+  "sessions": {
+    "subagents": {
+      "allowAgents": [
+        "task-router",
+        "cron-manager",
+        "dto-generator",
+        "controller-builder",
+        "swagger-writer",
+        "cron-builder",
+        "hook-builder",
+        "plugin-wirer"
+      ],
+      "runTimeoutSeconds": 120
+    }
+  }
+}

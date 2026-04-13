@@ -1,0 +1,11 @@
+{
+  "id": "webhook-builder",
+  "role": "webhook-builder",
+  "model": "fast-default",
+  "temperature": 0.1,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/integrations"
+  ]
+}

@@ -1,0 +1,3 @@
+- El frontend no usa service_role
+- Todo cambio visual debe respetar estado y tenancy reales
+- Los formularios deben mapear a contratos API claros

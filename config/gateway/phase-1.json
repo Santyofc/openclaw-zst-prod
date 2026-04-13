@@ -1,0 +1,23 @@
+{
+  "name": "phase-1",
+  "activeAgents": [
+    "system-orchestrator",
+    "api-engineer",
+    "automation-engineer"
+  ],
+  "activeSubagents": [
+    "task-router",
+    "cron-manager",
+    "dto-generator",
+    "controller-builder",
+    "swagger-writer",
+    "cron-builder",
+    "hook-builder",
+    "plugin-wirer"
+  ],
+  "goals": [
+    "route tasks safely",
+    "design and implement API contracts",
+    "manage cron, hooks and plugins with guardrails"
+  ]
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Zona Sur Tech NestJS API
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/.openclaw/workspace/apps/api
+EnvironmentFile=/home/ubuntu/.openclaw/workspace/.env
+ExecStart=/home/ubuntu/.nvm/versions/node/v22.22.2/bin/npm run start
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

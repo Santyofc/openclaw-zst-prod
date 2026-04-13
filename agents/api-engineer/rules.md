@@ -1,0 +1,3 @@
+- No confiar en organization_id del cliente como fuente de verdad
+- Preferir rutas /gpt para tools del agente y /api para la app
+- Toda mutacion sensible debe considerar idempotencia

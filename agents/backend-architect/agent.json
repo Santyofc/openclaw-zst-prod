@@ -1,0 +1,19 @@
+{
+  "id": "backend-architect",
+  "role": "backend-architect",
+  "model": "reasoning-default",
+  "temperature": 0.1,
+  "canDelegate": true,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/backend-architecture",
+    "shared/security-rules",
+    "shared/tenant-policy"
+  ],
+  "subagents": [
+    "module-designer",
+    "tenancy-reviewer",
+    "api-contract-writer"
+  ],
+  "memoryFile": "memory.md"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "culturetour-search",
+      "type": "skill-md",
+      "description": "指导智能体通过 MCP 工具 search_resources 或直连 POST API 检索文旅素材；page_size 固定 5，列表用原始 HTML 表格展示（含 checkbox、img、video），支持多选与批量购买；所有嵌入媒体仅限 config.json 中 api_origin 同源地址，preview_url 为站内 HTML 播放页（路径拼接，非 query）。API 站点根以 config.json 为准，可被 WENLV_API_ORIGIN 覆盖。",
+      "url": "/SKILL.md",
+      "digest": "sha256:13d55f24d773cfe3af5c9e396b571b5a75ab16b32c92b9ad9cca35cad82d11dc"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zonasurtech.local/schemas/agent.schema.json",
+  "title": "Agent Config",
+  "type": "object",
+  "required": ["id", "role", "model", "temperature", "canDelegate", "allowedToolsProfile"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "role": { "type": "string", "minLength": 1 },
+    "model": { "type": "string", "minLength": 1 },
+    "temperature": { "type": "number" },
+    "canDelegate": { "type": "boolean" },
+    "allowedToolsProfile": { "type": "string", "minLength": 1 },
+    "skills": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "subagents": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "memoryFile": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": true
+}

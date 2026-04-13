@@ -1,0 +1,85 @@
+{
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "lan",
+    "auth": {
+      "token": "REPLACE_OPENCLAW_GATEWAY_TOKEN"
+    },
+    "controlUi": {
+      "enabled": true,
+      "allowedOrigins": [
+        "https://agent.zonasurtech.online"
+      ]
+    },
+    "trustedProxies": [
+      "127.0.0.1"
+    ]
+  },
+  "cron": {
+    "enabled": true,
+    "maxConcurrentRuns": 4
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "openai-codex/gpt-5.3-codex",
+        "fallbacks": [
+          "litellm/groq-llama3-70b",
+          "litellm/openrouter-free",
+          "ollama/llama3.2"
+        ]
+      },
+      "timeoutSeconds": 600,
+      "compaction": {
+        "mode": "safeguard"
+      }
+    },
+    "list": [
+      {"id":"main"},
+      {
+        "id":"zen",
+        "workspace":"/home/ubuntu/.openclaw/workspaces/zona-sur-tech/zen",
+        "agentDir":"/home/ubuntu/.openclaw/agents/zen/agent",
+        "model":"openai-codex/gpt-5.3-codex",
+        "tools":{"profile":"full","deny":["browser"],"exec":{"security":"deny"}},
+        "subagents":{"allowAgents":["support","sales","billing","ops","dev"],"requireAgentId":true}
+      },
+      {
+        "id":"support",
+        "workspace":"/home/ubuntu/.openclaw/workspaces/zona-sur-tech/support",
+        "agentDir":"/home/ubuntu/.openclaw/agents/support/agent",
+        "model":"openai-codex/gpt-5.3-codex",
+        "tools":{"profile":"full","exec":{"security":"deny"}}
+      },
+      {
+        "id":"sales",
+        "workspace":"/home/ubuntu/.openclaw/workspaces/zona-sur-tech/sales",
+        "agentDir":"/home/ubuntu/.openclaw/agents/sales/agent",
+        "model":"openai-codex/gpt-5.3-codex",
+        "tools":{"profile":"full","exec":{"security":"deny"}}
+      },
+      {
+        "id":"billing",
+        "workspace":"/home/ubuntu/.openclaw/workspaces/zona-sur-tech/billing",
+        "agentDir":"/home/ubuntu/.openclaw/agents/billing/agent",
+        "model":"openai-codex/gpt-5.3-codex",
+        "tools":{"profile":"full","exec":{"security":"deny"}}
+      },
+      {
+        "id":"ops",
+        "workspace":"/home/ubuntu/.openclaw/workspaces/zona-sur-tech/ops",
+        "agentDir":"/home/ubuntu/.openclaw/agents/ops/agent",
+        "model":"openai-codex/gpt-5.3-codex",
+        "tools":{"profile":"full","alsoAllow":["browser"],"exec":{"security":"deny"}}
+      },
+      {
+        "id":"dev",
+        "workspace":"/home/ubuntu/.openclaw/workspaces/zona-sur-tech/dev",
+        "agentDir":"/home/ubuntu/.openclaw/agents/dev/agent",
+        "model":"openai-codex/gpt-5.3-codex",
+        "tools":{"profile":"full","exec":{"security":"full","ask":"always"}}
+      }
+    ]
+  }
+}

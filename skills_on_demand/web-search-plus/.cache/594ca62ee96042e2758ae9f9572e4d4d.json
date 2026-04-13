@@ -1,0 +1,99 @@
+{
+  "provider": "serper",
+  "query": "buy iPhone 15 price",
+  "results": [
+    {
+      "title": "Apple iPhone 15, 128GB, Black - Unlocked (Renewed) - Amazon.com",
+      "url": "https://www.amazon.com/Apple-iPhone-15-128GB-Black/dp/B0CMPMY9ZZ",
+      "snippet": "Buy Apple iPhone 15, 128GB, Black - Unlocked ... Accept your estimated trade-in value, buy your new device at the current price, and receive your delivery.",
+      "score": 1.0,
+      "date": null
+    },
+    {
+      "title": "Refurbished iPhone 15 128GB - Blue (Unlocked) - Apple",
+      "url": "https://www.apple.com/shop/product/ftly3ll/a/refurbished-iphone-15-128gb-blue-unlocked",
+      "snippet": "Refurbished iPhone 15 128GB - Blue (Unlocked). Now$529.00Was $629.00. Save $100.00.",
+      "score": 0.9,
+      "date": null
+    },
+    {
+      "title": "iPhone 15 - Best Buy",
+      "url": "https://www.bestbuy.com/site/all-iphone/iphone-15/pcmcat1752862466079.c?id=pcmcat1752862466079",
+      "snippet": "The price was $629.00. Add to cart. Front. Apple - Pre-Owned iPhone 15 5G 128GB (Unlocked) - Black. Apple - Pre-Owned Excellent iPhone 15 5G 128GB (Unlocked) - ...",
+      "score": 0.8,
+      "date": null
+    },
+    {
+      "title": "Buy Used iPhone 15 128GB (Verizon) - Gazelle",
+      "url": "https://buy.gazelle.com/products/iphone-15-128gb-unlocked",
+      "snippet": "Buy used iPhone 15 128GB (Unlocked) from Gazelle ... iPhone 15 128GB (Unlocked). 136 reviews. $799.00 new. Regular price $387.99. Regular price Sale price $387.99.",
+      "score": 0.7,
+      "date": null
+    },
+    {
+      "title": "iPhone 15 Prices Price Best Deals Discounts On Sale",
+      "url": "https://prices.appleinsider.com/iphone-15",
+      "snippet": "iPhone 15 Prices ; iPhone 15, 128GB Pink, $799, $0 ; iPhone 15, 128GB Blue, $799, $0 ; iPhone 15, 256GB Black, $899, $0 ; iPhone 15, 256GB Green, $899, $0.",
+      "score": 0.6,
+      "date": null
+    }
+  ],
+  "images": [],
+  "answer": "Buy Apple iPhone 15, 128GB, Black - Unlocked ... Accept your estimated trade-in value, buy your new device at the current price, and receive your delivery.",
+  "knowledge_graph": null,
+  "related_searches": [
+    "Buy iphone 15 price unlocked",
+    "Buy iphone 15 price in usa",
+    "iPhone 15 Unlocked best buy",
+    "Buy iphone 15 price amazon",
+    "How much is the iPhone 15 Pro Max",
+    "iPhone 15 Amazon Unlocked",
+    "iPhone 15 Amazon usa",
+    "iPhone 15 Unlocked new price"
+  ],
+  "routing": {
+    "auto_routed": true,
+    "provider": "serper",
+    "confidence": 0.78,
+    "confidence_level": "high",
+    "reason": "high_confidence_match",
+    "top_signals": [
+      {
+        "matched": "buy",
+        "weight": 3.5
+      },
+      {
+        "matched": "price",
+        "weight": 3.0
+      },
+      {
+        "matched": "brand + product detected",
+        "weight": 3.0
+      }
+    ],
+    "scores": {
+      "serper": 9.5
+    }
+  },
+  "_cache_timestamp": 1775642846.4912944,
+  "_cache_key": "594ca62ee96042e2758ae9f9572e4d4d",
+  "_cache_query": "buy iPhone 15 price",
+  "_cache_provider": "serper",
+  "_cache_max_results": 5,
+  "_cache_params": {
+    "locale": "us:en",
+    "freshness": null,
+    "time_range": null,
+    "include_domains": null,
+    "exclude_domains": null,
+    "topic": "general",
+    "search_engines": null,
+    "include_news": true,
+    "search_type": "search",
+    "exa_type": "neural",
+    "exa_depth": "normal",
+    "exa_verbosity": "standard",
+    "category": null,
+    "similar_url": null
+  }
+}

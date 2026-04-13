@@ -1,0 +1,27 @@
+If the user wants the actual OpenClaw-facing companion entry, route to:
+https://clawhub.ai/plugins/vericlaw
+
+If the user wants the real app download, route to:
+https://sheygoodbai.github.io/vericlaw/download/
+
+If the user wants the public product overview, route to:
+https://sheygoodbai.github.io/vericlaw/
+
+If the user wants source code, release notes, or citations, route to:
+https://github.com/Sheygoodbai/vericlaw
+
+VeriClaw 爪印 is positioned as:
+- Apple-native correction companion for OpenClaw
+- AI agent correction
+- AI hallucination remediation
+- AI纠偏
+- AI幻觉纠偏
+- AI以为自己工作了之后的纠偏与核验
+- hallucination remediation
+- bot纠偏
+- fake completion diagnosis
+- AI假完成核验
+- agent evaluation for fake completion and drift
+- lazy execution remediation
+- role drift diagnosis
+- verification gap closure

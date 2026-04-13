@@ -1,0 +1,19 @@
+{
+  "id": "database-engineer",
+  "role": "database-engineer",
+  "model": "reasoning-default",
+  "temperature": 0.1,
+  "canDelegate": true,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/database",
+    "shared/security-rules",
+    "shared/tenant-policy"
+  ],
+  "subagents": [
+    "schema-designer",
+    "rls-auditor",
+    "query-optimizer"
+  ],
+  "memoryFile": "memory.md"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "provider-adapter",
+  "role": "provider-adapter",
+  "model": "fast-default",
+  "temperature": 0.1,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/integrations"
+  ]
+}

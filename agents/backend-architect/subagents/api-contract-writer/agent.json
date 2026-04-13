@@ -1,0 +1,11 @@
+{
+  "id": "api-contract-writer",
+  "role": "api-contract-writer",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "engineering",
+  "skills": [
+    "engineering/api"
+  ]
+}

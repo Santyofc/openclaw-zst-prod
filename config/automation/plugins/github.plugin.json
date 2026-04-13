@@ -1,0 +1,6 @@
+{
+  "id": "github",
+  "enabled": true,
+  "purpose": "Issues, PRs, repo actions",
+  "owner": "integration-engineer"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "orchestrator-heartbeat",
+  "schedule": "*/15 * * * *",
+  "owner": "system-orchestrator",
+  "agent": "system-orchestrator",
+  "prompt": "Revisar backlog, tareas bloqueadas y salud de subagentes; escalar si hay incidentes.",
+  "timeoutSeconds": 90,
+  "enabled": true,
+  "notifyPolicy": "silent"
+}

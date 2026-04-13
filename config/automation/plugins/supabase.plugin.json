@@ -1,0 +1,6 @@
+{
+  "id": "supabase",
+  "enabled": true,
+  "purpose": "Database and auth workflows",
+  "owner": "database-engineer"
+}

@@ -1,0 +1,15 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.openclaw/
+.clawhub/
+.venv-test/
+memory/
+*.bak
+*.clobbered.*

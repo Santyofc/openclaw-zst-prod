@@ -1,0 +1,12 @@
+{
+  "id": "auth-auditor",
+  "role": "auth-auditor",
+  "model": "fast-default",
+  "temperature": 0,
+  "canDelegate": false,
+  "allowedToolsProfile": "security",
+  "skills": [
+    "engineering/security",
+    "shared/security-rules"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "profile": "engineering",
+  "allow": [
+    "exec",
+    "web_search",
+    "message",
+    "sessions_spawn",
+    "subagents"
+  ],
+  "deny": [
+    "dangerous_fs_delete"
+  ]
+}
